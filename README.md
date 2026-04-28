@@ -3,7 +3,7 @@ Built using **Express**, **EJS**, **modular routers**, **dynamic data**, and **r
 
 ---
 
-## 🌐 Live Features
+## Live Features
 
 ### ✔ Home Page  
 Static content + interactive JavaScript button.
@@ -25,7 +25,7 @@ Each subpage:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 tulip-website/
@@ -64,7 +64,7 @@ tulip-website/
 
 ---
 
-## 🧩 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
