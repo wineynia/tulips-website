@@ -1,0 +1,27 @@
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+
+
+<body class="type-details" styles="<% if (tulip) { %>--bg-header:<%= tulip.theme %>;<% } %>">
+  <%- include("../partials/header") %>
+  <%- include("../partials/nav") %>
+  
+  <% if (tulip) { %>
+    <section class="detail">
+      <div>
+        <img src="<%= tulip.image %>" alt="<%= tulip.name %>">
+        <p><strong>Color:</strong> <%= tulip.color %></p>
+        <p><strong>Height:</strong> <%= tulip.height %></p>
+        <p><%= tulip.description %></p>
+        <a href="/tulips">← Back to Tulip Types</a>
+      </div>
+    </section>
+  <% } else { %>
+    <p>Tulip not found.</p>
+  <% } %>
+
+  <%- include("../partials/footer") %>
+</body>
+  

@@ -1,0 +1,24 @@
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+
+
+<body class="types">
+  <%- include("../partials/header") %>
+  <%- include("../partials/nav") %>
+  
+  <ul class="card-list">
+    <% tulipTypes.forEach(t => { %>
+      <li class="card">
+        <a href="/tulips/<%= t.slug %>">
+          <h3><%= t.name %></h3>
+          <p><%= t.color %> • <%= t.height %></p>
+        </a>
+      </li>
+    <% }) %>
+  </ul>
+  
+  <%- include("../partials/footer") %>
+</body>
+  

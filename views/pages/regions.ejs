@@ -1,0 +1,22 @@
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+
+<body class="regions">
+  <%- include("../partials/header") %>
+  <%- include("../partials/nav") %>
+
+  <ul class="card-list">
+    <% tulipRegions.forEach(r => { %>
+      <li class="card">
+        <a href="/regions/<%= r.slug %>">
+          <h3><%= r.name %></h3>
+          <p><%= r.fact %></p>
+        </a>
+      </li>
+    <% }) %>
+  </ul>
+  
+  <%- include("../partials/footer") %>
+</body>

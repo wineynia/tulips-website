@@ -1,0 +1,26 @@
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+
+<body class="region-details <%= region.slug %>">
+  <%- include("../partials/header") %>
+  <%- include("../partials/nav") %>
+
+  <% if (region) { %>
+    
+    <section class="detail">
+        <div>
+        <div class="region-image"></div>
+        <p><strong>Fact:</strong> <%= region.fact %></p>
+        <p><%= region.description %></p>
+        <a href="/regions">← Back to Regions</a>
+      </div>
+    </section>
+    
+  <% } else { %>
+    <p>Region not found.</p>
+  <% } %>
+
+  <%- include("../partials/footer") %>
+</body>

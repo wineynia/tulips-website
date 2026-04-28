@@ -1,0 +1,26 @@
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="/styles/main.css" />
+  <script src="/scripts/button.js" defer></script>
+</head>
+
+<body class="home">
+  <%- include("../partials/header") %> <%- include("../partials/nav") %>
+
+  <section class="hero">
+    <p>
+      Tulips are spring-blooming flowers known for their bright colors and
+      elegant shapes.
+    </p>
+    <p>
+      They originated in Central Asia and became iconic in the Netherlands during the 17th century.
+Over time, tulips spread across Europe and became symbols of beauty, elegance, and renewal.
+Today, they are grown in countless varieties and colors, each carrying its own meaning — from love and cheerfulness to gratitude and hope.
+Their short but vibrant blooming season makes them one of the most celebrated flowers of spring.
+    </p>
+    <button id="magicBtn">Hint!</button>
+    <div id="message"></div>
+  </section>
+
+  <%- include("../partials/footer") %>
+</body>
